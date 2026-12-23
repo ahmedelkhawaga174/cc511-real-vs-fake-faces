@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,false_positive,false_negative
+MobileNetV2,0.9845,0.9857,0.9857,0.9857,2,2
+MobileNetV2 ensemble,0.9884,0.9858,0.9929,0.9893,2,1
+EfficientNetB0,0.9884,0.9928,0.9857,0.9892,1,2
+EfficientNetB0 ensemble,0.9884,0.9858,0.9929,0.9893,2,1
