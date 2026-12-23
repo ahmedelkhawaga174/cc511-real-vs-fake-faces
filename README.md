@@ -11,7 +11,7 @@ Can ImageNet features distinguish real portraits from StyleGAN2 faces? This [not
 
 ## Reported results
 
-The project report records the following scores on 258 held-out images. Fake is the positive class at a threshold of 0.5. The [metrics](reported_metrics.csv) were transcribed from the report. The source notebook has no saved cell outputs.
+The project report records the following scores on 258 held-out images. Fake is the positive class at a threshold of 0.5. The [metrics](reported_metrics.csv) were transcribed from the report. All four rows match the test scores in Kaggle Version 1 (run 383729702, 16 December 2026). The notebook includes all 16 executed code cells and 10 plots. See sections 8–10 for fold scores, training curves, confusion matrices and misclassified examples.
 
 | Model | Accuracy | Precision | Recall | F1 | Errors |
 |---|---:|---:|---:|---:|---:|
