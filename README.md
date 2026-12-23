@@ -1,7 +1,11 @@
 # Real vs. Fake Faces
 CC511 · Introduction to Artificial Intelligence · AASTMT
 
-**Team member** · Ahmed Ibrahim Eldesoky
+**Team members**
+
+- Ahmed Ibrahim Eldesoky
+- Ahmed Tarek Mansour
+- Ahmed Mohamed Elkelany
 
 Can ImageNet features distinguish real portraits from StyleGAN2 faces? This [notebook](CC511_Real_vs_Fake_Faces.ipynb) compares MobileNetV2 and EfficientNetB0 on [Fake vs Real Faces (Hard)](https://www.kaggle.com/datasets/hamzaboulahia/hardfakevsrealfaces).
 
